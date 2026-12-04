@@ -1,0 +1,18 @@
+# Compiled & Build outputs
+backend/build/
+backend/.gradle/
+backend/out/
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+.gradle-check/
+.gradle-cache/
+
+# Environment & IDE
+.env
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
